@@ -19,9 +19,8 @@
         "sort-packages": true
     },
     "require": {
-        "php": ">=8.3",
-        "consolidation/robo": "^5.0",
-        "drupal/marvin": "4.x-dev"
+        "php": ">=8.4",
+        "drupal/marvin": "11.3.x-dev"
     },
     "require-dev": {
         "ext-pdo": "*",
@@ -48,19 +47,6 @@
         "weitzman/drupal-test-traits": "^2.1"
     },
     "suggest": {
-        "drush/drush": "^13.0"
-    },
-    "autoload": {
-        "psr-4": {
-            "Drush\\Commands\\marvin_behat\\": "Commands/marvin_behat/",
-            "Drupal\\marvin_behat\\": "src/"
-        }
-    },
-    "extra": {
-        "drush": {
-            "services": {
-                "drush.services.yml": "*"
-            }
-        }
+        "drush/drush": "^13.7"
     }
 }
